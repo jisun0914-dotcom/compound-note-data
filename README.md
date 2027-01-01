@@ -36,12 +36,12 @@
 | `usdkrw.value` | number | 출처 줄 `환율: 1,325.9원` | 천 단위 쉼표, 소수 1~2자리 |
 | `usdkrw.note` | string | 출처 줄 `(12-31 종가)` | 괄호 안 문구 |
 
-앱은 `indicators.json` 을 읽어 위 값만 바꾸고, **`잔고: 12-25 캡처` 등 개인 영역 문구와 다른 탭은 건드리지 않습니다.**
+앱은 `indicators.json` 을 읽어 위 값만 바꾸고, **`잔고: …` 등 개인 영역 문구와 다른 탭은 건드리지 않습니다.**
 JSON 전체가 유효할 필요는 없고, 있는 키만 반영합니다(없는 값은 이전 값 유지).
 
 ## 갱신 방법
 
-1. 이 저장소를 `main` 브랜치로 클론한 폴더에서 `indicators.json` 의 숫자·문구를 고친다 (예: `/workspace/compound-note-data`).
+1. 이 저장소를 `main` 브랜치로 클론한 폴더에서 `indicators.json` 의 숫자·문구를 고친다.
 2. 커밋 후 `git push origin main`. GitHub Pages 가 1~2분 안에 새 파일을 서빙한다.
 3. `curl -sS "https://jisun0914-dotcom.github.io/compound-note-data/indicators.json?t=$(date +%s)"` 로 바뀐 값 확인.
 
