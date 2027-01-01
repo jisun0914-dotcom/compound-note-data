@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026.12.31 미국 장 마감",
+  "updatedDateShort": "12-31 미국 장 마감",
+  "qqq": {
+    "price": 662.52,
+    "ma60": 680.05,
+    "pct60": -2.58,
+    "ma120": 698.34,
+    "pct120": -5.13,
+    "ma200": 690.01,
+    "pct200": -3.98,
+    "high52w": 762.86,
+    "pctHigh52w": -13.2,
+    "badge": "120일선 -5%↓ · 분할매수",
+    "badgeAlert": true,
+    "note": "60일·120일 평균보다 모두 낮고 120일선 대비 -5%를 하회했어요. 고점({high52w}) 대비 {pctHigh52w} · 더 떨어질 수 있어 조금씩 나눠 사기 (참고: 200일선 {ma200}, {pct200})"
+  },
+  "fearGreed": {
+    "score": 41,
+    "badge": "공포 · 하락 중",
+    "badgeAlert": true,
+    "pinLeft": 41
+  },
+  "vix": {
+    "value": 17.69,
+    "changePct": 5.17,
+    "badge": "보통 · 상승",
+    "badgeAlert": false,
+    "pinLeft": 65.7
+  },
+  "us10y": {
+    "value": 5.21,
+    "changeBp": 15,
+    "badge": "고금리 부담",
+    "badgeAlert": false,
+    "pinLeft": 83.4
+  },
+  "usdkrw": {
+    "value": 1325.9,
+    "note": "12-31 종가"
+  }
+}
